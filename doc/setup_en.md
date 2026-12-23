@@ -113,14 +113,14 @@ git checkout v1.0.2
 pip install -e .
 ```
 
-### 2.4 Install pnd_rl_gym
+### 2.4 Install xbotics_rl_gym
 
 #### 2.4.1 Download
 
 Clone the repository using Git:
 
 ```bash
-git clone https://github.com/pndbotics/pnd_rl_gym.git
+git clone https://github.com/XboticsTech/xbotics_rl_gym.git
 ```
 
 #### 2.4.2 Install
@@ -128,7 +128,7 @@ git clone https://github.com/pndbotics/pnd_rl_gym.git
 Navigate to the directory and install it:
 
 ```bash
-cd pnd_rl_gym
+cd xbotics_rl_gym
 pip install -e .
 ```
 
@@ -181,7 +181,7 @@ python legged_gym/scripts/train.py --task=adam_lite --wandb
 Clone the repository using Git:
 
 ```bash
-git clone https://github.com/pndbotics/pnd_sdk_python.git
+git clone https://github.com/XboticsTech/xbotics_sdk_python.git
 ```
 
 #### 2.6.2 Install
@@ -189,7 +189,7 @@ git clone https://github.com/pndbotics/pnd_sdk_python.git
 Navigate to the directory and install it:
 
 ```bash
-cd pnd_sdk_python
+cd xbotics_sdk_python
 pip install -e .
 ```
 
@@ -206,12 +206,12 @@ cd isaacgym/python/examples
 python 1080_balls_of_solitude.py
 ```
 
-### 3.2 Verify pnd_rl_gym
+### 3.2 Verify xbotics_rl_gym
 
 Run a training command to test if the environment is working properly:
 
 ```bash
-cd pnd_rl_gym
+cd xbotics_rl_gym
 python legged_gym/scripts/train.py --task=adam_lite --headless --num_envs=64 --max_iterations=1
 ```
 

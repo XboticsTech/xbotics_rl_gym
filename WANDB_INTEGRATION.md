@@ -1,4 +1,4 @@
-# WandB Integration for pndbotics rl Gym
+# WandB Integration for Xbotics RL Gym
 
 This document describes the Weights & Biases (WandB) integration for experiment tracking and visualization.
 

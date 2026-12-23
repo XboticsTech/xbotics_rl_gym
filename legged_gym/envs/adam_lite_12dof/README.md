@@ -129,7 +129,7 @@ The environment includes the following reward components:
 ### Start Training
 
 ```bash
-cd /path/to/pnd_rl_gym
+cd /path/to/xbotics_rl_gym
 python legged_gym/scripts/train.py --task=adam_lite_12dof
 ```
 

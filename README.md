@@ -1,12 +1,12 @@
 <div align="center">
-  <h1 align="center">PNDbotics RL GYM</h1>
+  <h1 align="center">Xbotics RL GYM</h1>
   <!-- <p align="center">
     <span> 🌎English </span> | <a href="README_zh.md"> 🇨🇳中文 </a>
   </p> -->
 </div>
 
 <p align="center">
-  <strong>This is a repository for reinforcement learning implementation based on PNDbotics robots, supporting PNDbotics adam_lite_12dof.</strong> 
+  <strong>This is a repository for reinforcement learning implementation based on Xbotics robots, supporting Xbotics adam_lite_12dof.</strong>
 </p>
 
 <div align="center">
@@ -41,7 +41,7 @@ Run the following command to start training:
 
 ```bash
 screen -S pndbotics
-cd ~/Documents/pndbotics_rl_gym
+cd ~/Documents/xbotics_rl_gym
 conda activate pndbotics-rl
 python legged_gym/scripts/train.py --task=adam_lite_12dof --headless
 ```
@@ -364,7 +364,7 @@ This repository is built upon the support and contributions of the following ope
 - [legged\_gym](https://github.com/leggedrobotics/legged_gym): The foundation for training and running codes.
 - [rsl\_rl](https://github.com/leggedrobotics/rsl_rl.git): Reinforcement learning algorithm implementation.
 - [mujoco](https://github.com/google-deepmind/mujoco.git): Providing powerful simulation functionalities.
-- [pndbotics\_sdk2\_python](https://github.com/pndbotics/pndbotics_sdk2_python.git): Hardware communication interface for physical deployment.
+- [xbotics_sdk_python](https://github.com/XboticsTech/xbotics_sdk_python): Hardware communication interface for physical deployment.
 
 ---
 

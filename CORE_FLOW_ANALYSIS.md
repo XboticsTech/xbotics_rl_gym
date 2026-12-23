@@ -1,4 +1,4 @@
-# PND RL Gym 核心流程分析
+# Xbotics RL Gym 核心流程分析
 
 > 快速理解基于强化学习的腿式机器人运动控制系统
 
@@ -589,7 +589,7 @@ hidden[t-1] ──┘
 ## 📁 代码结构
 
 ```
-pnd_rl_gym/
+xbotics_rl_gym/
 ├── legged_gym/                        # 核心训练代码
 │   ├── envs/                          # 环境定义
 │   │   ├── base/
@@ -670,7 +670,7 @@ cd isaacgym/python
 pip install -e .
 
 # 4. 安装本项目
-cd pnd_rl_gym
+cd xbotics_rl_gym
 pip install -e .
 ```
 
@@ -810,11 +810,11 @@ A: 增强Domain Randomization、在真机上微调（Fine-tuning）、使用更�
 ---
 
 **文档生成时间**：2025-10-13  
-**适用版本**：pndbotics rl Gym v1.0  
+**适用版本**：Xbotics RL Gym v1.0
 **维护者**：AI Assistant
 
 如有问题，请参考：
 - 📖 [README.md](README.md)
 - 🇨🇳 [README_zh.md](README_zh.md)
-- 🔗 [GitHub Issues](https://github.com/pndbotics/pnd_rl_gym/issues)
+- 🔗 [GitHub Issues](https://github.com/XboticsTech/xbotics_rl_gym/issues)
 
